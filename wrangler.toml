@@ -10,4 +10,5 @@ directory = "./public"
 [[d1_databases]]
 binding = "DB"                      # কোডে env.DB হিসেবে পাবেন
 database_name = "saad-db"
-database_id = "42464280-55c6-45cd-9d0c-18320d72fad1"
+database_id = "আপনার-d1-database-id"
+migrations_dir = "migrations"
